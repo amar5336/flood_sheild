@@ -1,0 +1,14 @@
+# Python & environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+.DS_Store
+node_modules/
+dist/
+
+# Raw datasets & large regenerated artifacts
+*.csv
+member1_regression/models/rise_rf_model.joblib
